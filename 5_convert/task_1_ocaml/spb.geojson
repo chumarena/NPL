@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "name": "Saint Petersburg sights",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Эрмитаж", "description": "State Hermitage Museum", "founded": 1764, "unesco": true},
+      "geometry": {"type": "Point", "coordinates": [30.3146, 59.9398]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Невский проспект", "length_km": 4.5},
+      "geometry": {"type": "LineString", "coordinates": [[30.3086, 59.9369], [30.3240, 59.9354], [30.3605, 59.9310], [30.3866, 59.9234]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Летний сад", "description": "Garden with a pond <inside>"},
+      "geometry": {"type": "Polygon", "coordinates": [
+        [[30.3330, 59.9480], [30.3385, 59.9480], [30.3385, 59.9430], [30.3330, 59.9430], [30.3330, 59.9480]],
+        [[30.3350, 59.9460], [30.3360, 59.9460], [30.3360, 59.9450], [30.3350, 59.9450], [30.3350, 59.9460]]
+      ]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Разводные мосты", "count": 3},
+      "geometry": {"type": "MultiPoint", "coordinates": [[30.3086, 59.9415], [30.3283, 59.9481], [30.3480, 59.9506, 5]]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Острова", "tags": ["island", "park"]},
+      "geometry": {"type": "MultiPolygon", "coordinates": [
+        [[[30.2650, 59.9790], [30.2900, 59.9790], [30.2900, 59.9700], [30.2650, 59.9700], [30.2650, 59.9790]]],
+        [[[30.2300, 59.9750], [30.2500, 59.9750], [30.2500, 59.9650], [30.2300, 59.9650], [30.2300, 59.9750]]]
+      ]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Петропавловская крепость"},
+      "geometry": {"type": "GeometryCollection", "geometries": [
+        {"type": "Point", "coordinates": [30.3166, 59.9500]},
+        {"type": "LineString", "coordinates": [[30.3120, 59.9510], [30.3220, 59.9490]]}
+      ]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "No geometry", "note": null},
+      "geometry": null
+    }
+  ]
+}

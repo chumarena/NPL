@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Nameless;Contact;;;
+TEL:+7 999 000 00 00
+this line has no colon
+X-CUSTOM-FIELD:custom value
+END:VCARD
+TEL:+7 123 outside any card
+BEGIN:VCARD
+VERSION:3.0
+FN:Unfinished Card

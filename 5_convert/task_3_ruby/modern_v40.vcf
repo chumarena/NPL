@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Olga Kuznetsova
+N:Kuznetsova;Olga;;;
+NICKNAME:Olya,Olechka
+EMAIL;TYPE=home:olga@example.net
+EMAIL;TYPE=work:o.kuznetsova@company.example
+TEL;TYPE="cell,voice";VALUE=uri:tel:+7-900-111-22-33
+ADR;TYPE=home:;;Nevsky pr. 28;Saint Petersburg;;191186;Russia
+BDAY:19920830
+UID:urn:uuid:4fbe8971-0bc3-424c-9c26-36c3e1eff6b1
+END:VCARD

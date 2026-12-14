@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Apple Inc.//macOS 15.0//EN
+N:Smirnova;Anna;Sergeevna;Dr.;
+FN:Dr. Anna Smirnova
+ORG:Hermitage Museum;Research Department;
+TITLE:Senior researcher
+item1.EMAIL;type=INTERNET;type=pref:anna.smirnova@example.org
+item1.X-ABLabel:_$!<Work>!$_
+TEL;type=CELL;type=VOICE;type=pref:+7 (921) 555-12-34
+TEL;type=WORK;type=VOICE:+7 812 710-90-79
+item2.ADR;type=WORK;type=pref:;Room 12;Dvortsovaya nab.\, 34;Saint Petersburg;;
+ 190000;Russia
+BDAY:1985-04-12
+URL:https://example.org/~asmirnova
+NOTE:Met at the conference\, 2026.\nInterested in tensor methods.
+X-SOCIALPROFILE;type=telegram:@anna_smirnova
+END:VCARD

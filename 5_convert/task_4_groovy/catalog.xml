@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog name="Home library">
+  <book id="b1">
+    <title>Преступление и наказание</title>
+    <author>Фёдор Достоевский</author>
+    <year>1866</year>
+    <genre>Classics</genre>
+    <price currency="RUB">450</price>
+    <isbn>978-5-17-090651-4</isbn>
+    <rating>4.8</rating>
+  </book>
+  <book id="b2">
+    <title>Мастер и Маргарита</title>
+    <author>Михаил Булгаков</author>
+    <year>1967</year>
+    <genre>Classics</genre>
+    <price currency="RUB">520</price>
+    <rating>4.9</rating>
+  </book>
+  <book id="b3">
+    <title>Structure and Interpretation of Computer Programs</title>
+    <author>Harold Abelson</author>
+    <author>Gerald Jay Sussman</author>
+    <year>1985</year>
+    <genre>Programming</genre>
+    <price currency="EUR">55.90</price>
+    <isbn>978-0-262-51087-5</isbn>
+  </book>
+  <book id="b4">
+    <title>The C Programming Language</title>
+    <author>Brian Kernighan</author>
+    <author>Dennis Ritchie</author>
+    <year>1978</year>
+    <genre>Programming</genre>
+    <price currency="EUR">48.00</price>
+    <rating>4.7</rating>
+  </book>
+  <book id="b5">
+    <title>Программирование на языке Haskell &amp; не только</title>
+    <author>Денис Москвин</author>
+    <year>2024</year>
+    <genre>Programming</genre>
+    <price currency="RUB">1290</price>
+  </book>
+  <book id="b6">
+    <title>Пикник на обочине</title>
+    <author>Аркадий Стругацкий</author>
+    <author>Борис Стругацкий</author>
+    <year>1972</year>
+    <genre>Science fiction</genre>
+    <price currency="RUB">390</price>
+    <rating>4.8</rating>
+  </book>
+  <book id="b7">
+    <title>Solaris</title>
+    <author>Stanisław Lem</author>
+    <year>1961</year>
+    <genre>Science fiction</genre>
+    <price currency="EUR">12.50</price>
+  </book>
+  <book id="b8">
+    <title>Шахматные основы</title>
+    <author>Хосе Рауль Капабланка</author>
+    <year>1921</year>
+    <genre>Chess</genre>
+    <price currency="RUB">600</price>
+    <rating>4.6</rating>
+  </book>
+  <book id="b9">
+    <title>Book without a year</title>
+    <author>Unknown</author>
+    <genre>Chess</genre>
+    <price currency="RUB">100</price>
+  </book>
+  <book id="b10">
+    <title>Book with a bad price</title>
+    <author>Somebody</author>
+    <year>2001</year>
+    <genre>Classics</genre>
+    <price currency="RUB">free</price>
+  </book>
+</catalog>

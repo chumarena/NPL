@@ -1,0 +1,15 @@
+{
+  "service": "shop-api",
+  "version": "1.4.2",
+  "updated_at": "2026-11-20T10:00:00Z",
+  "debug": false,
+  "port": 8080,
+  "tags": ["web", "orders", "payments"],
+  "database": {"host": "db.local", "port": 5432, "pool": 10},
+  "users": [
+    {"id": 1, "name": "Anna", "email": "anna@example.com", "roles": ["admin"]},
+    {"id": 2, "name": "Boris", "email": "boris@example.com", "roles": ["editor"]},
+    {"id": 3, "name": "Vera", "email": "vera@example.com", "roles": []}
+  ],
+  "path/with~special": 1
+}

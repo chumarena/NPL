@@ -1,0 +1,29 @@
+{
+  "title": "Shop backend configuration",
+  "version": 3,
+  "debug": false,
+  "released": "2026-11-23T10:00:00Z",
+  "ratio": 0.75,
+  "big_id": 123456789012345678901234,
+  "motd": "Welcome!\nHave a nice day, \"customer\".",
+  "tags": ["web", "orders", "payments"],
+  "empty_list": [],
+  "matrix": [[1, 2], [3, 4]],
+  "deprecated": null,
+  "owner": {
+    "name": "Admin",
+    "since": "2025-09-01",
+    "contacts": {"email": "owner@example.com", "phone": null}
+  },
+  "database": {
+    "host": "db.local",
+    "port": 5432,
+    "options": {"ssl": true, "timeout sec": 30}
+  },
+  "servers": [
+    {"name": "alpha", "ip": "10.0.0.1", "roles": ["frontend"], "limits": {"cpu": 2, "memory_gb": 4}},
+    {"name": "beta", "ip": "10.0.0.2", "roles": ["backend", "worker"], "limits": {"cpu": 8, "memory_gb": 16}}
+  ],
+  "mixed": [1, "two", {"three": 3}],
+  "ключ на русском": "значение"
+}

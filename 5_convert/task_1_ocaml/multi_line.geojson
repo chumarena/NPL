@@ -1,0 +1,11 @@
+{
+  "type": "Feature",
+  "properties": {"name": "Two lines"},
+  "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+      [[30.31, 59.93], [30.32, 59.94]],
+      [[30.33, 59.94], [30.34, 59.95, 4]]
+    ]
+  }
+}
